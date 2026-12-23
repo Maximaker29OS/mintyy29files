@@ -1,6 +1,6 @@
 // LAST GAME IS dungeons and degenerate gamble
 let files = [
-  "cl1",
+"altsingle"
 "cl100RoomsOfEnemies",
 "cl10bullets",
 "cl10minutestildawn",
@@ -565,6 +565,7 @@ let files = [
 "cldkccompetitioncart",
 "clDKNESCollection(1)",
 "clDKNESCollection",
+"clDigOutofPrison",
 "cldoblox",
 "cldogeminer",
 "cldogeminer2",
@@ -716,6 +717,7 @@ let files = [
 "clfallout",
 "clfamidash",
 "clfamidash128",
+"clfamidash2alpha",
 "clfamidashAlbum128",
 "clfamidashBSides128",
 "clfamidashCSides128",
@@ -793,6 +795,7 @@ let files = [
 "clfivenightsatyoshis",
 "clflappybird",
 "clflashsonic",
+"clFleurdeLis",
 "clfloodrunner",
 "clfloodrunner2",
 "clfloodrunner4",
@@ -2931,13 +2934,35 @@ let files = [
 "supremeduelistfix",
 "thiefpuzzle",
 "unpkg",
-"cl?"
+"cl?",
+"clcatmario",
+"clCeliasStupidROMHack",
+"clDigOutofPrison",
+"cldokidokiliteratureclub",
+"cldrivemad",
+"clfamidash2alpha",
+"clFleurdeLis",
+"clgranny3",
+"clgrowdenio",
+"clhalloween2600",
+"cllegoracers",
+"clpaperio3d",
+"clpokeaestheticred",
+"clpokecrystaladvanceredux",
+"clpokecrystallegacy",
+"clpokeemeraldextendedcut",
+"clpokeemeraldlegacy",
+"clpokeyellowlegacy",
+"clsausageflip",
+"clswitch",
+"clwariowaretouched"
 ];
 function generateAllSections() {
   try {
     document.getElementById("lolbutton").remove();
   } catch (e) {}
   const allChars = [
+   // there IS no sidebar  
     "0",
     "1",
     "2",
@@ -3023,7 +3048,7 @@ function generateAllSections() {
           const encoded = encodeURIComponent(normalized);
 
           fetch(
-            `https://cdn.jsdelivr.net/gh/bubbls/ugs-singlefile/UGS-Files/${encoded}?t=${Date.now()}`,
+            `https://cdn.jsdelivr.net/gh/Maximaker29OS/mintyy29files/UGS-Files/${encoded}?t=${Date.now()}`,
           )
             .then((response) => response.text())
             .then((text) => {
@@ -3080,3 +3105,8 @@ function generateSidebar(allChars, filesByChar) {
   });
 }
 generateAllSections();
+//        ╥      ╥           ╥  ╥ ╓──╖ ╥──╥
+// ╓─╥─╥ ╓╥╖ ╓─╥ ╫─╖ ╥ ╥ ╥ ╥ ║  ║ ║  ╨ ║  ╨
+// ║ ║ ║  ║  ║ ║ ║   ║ ║ ║ ║ ║  ║ ║ ─╥ ╙──╖  + A fork of bubbls/ugs-singlefile
+// ║ ║ ║  ║  ║ ║ ║ ║ ╙─╢ ╙─╢ ║  ║ ║  ║ ╥  ║
+// ╨ ╨ ╨ ╙╨╜ ╨ ╨ ╙─╜ ╙─╜ ╙─╜ ╙──╜ ╙──╨ ╨──╜ 
