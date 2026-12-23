@@ -1,6 +1,5 @@
 // LAST GAME IS dungeons and degenerate gamble
 let files = [
-  "cl1",
 "cl100RoomsOfEnemies",
 "cl10bullets",
 "cl10minutestildawn",
@@ -292,7 +291,7 @@ let files = [
 "clbotwds",
 "clbounceback",
 "clbouncemasters",
-"clbouncybasketball", 
+"clbouncybasketball",
 "clbouncymotors",
 "clBountyOfOne",
 "clbowlalt",
@@ -2962,6 +2961,7 @@ function generateAllSections() {
     document.getElementById("lolbutton").remove();
   } catch (e) {}
   const allChars = [
+   // there IS no sidebar  
     "0",
     "1",
     "2",
@@ -3047,7 +3047,7 @@ function generateAllSections() {
           const encoded = encodeURIComponent(normalized);
 
           fetch(
-            `https://cdn.jsdelivr.net/gh/Maximaker29OS/mintyy29files/${encoded}?t=${Date.now()}`,
+            `https://cdn.jsdelivr.net/gh/Maximaker29OS/mintyy29files/UGS-Files/${encoded}?t=${Date.now()}`,
           )
             .then((response) => response.text())
             .then((text) => {
@@ -3104,3 +3104,8 @@ function generateSidebar(allChars, filesByChar) {
   });
 }
 generateAllSections();
+//        ╥      ╥           ╥  ╥ ╓──╖ ╥──╥
+// ╓─╥─╥ ╓╥╖ ╓─╥ ╫─╖ ╥ ╥ ╥ ╥ ║  ║ ║  ╨ ║  ╨
+// ║ ║ ║  ║  ║ ║ ║   ║ ║ ║ ║ ║  ║ ║ ─╥ ╙──╖  + A fork of bubbls/ugs-singlefile
+// ║ ║ ║  ║  ║ ║ ║ ║ ╙─╢ ╙─╢ ║  ║ ║  ║ ╥  ║
+// ╨ ╨ ╨ ╙╨╜ ╨ ╨ ╙─╜ ╙─╜ ╙─╜ ╙──╜ ╙──╨ ╨──╜ 
